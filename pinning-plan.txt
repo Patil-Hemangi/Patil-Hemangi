@@ -1,0 +1,12 @@
+Recommended GitHub profile setup
+
+Bio:
+Cloud & Systems Engineer | AI Infrastructure | HPC | MS CS @ USF
+
+Pinned repositories:
+1. Computer-Architecture-Project_Gem5
+2. Your best healthcare or full-stack project
+3. BayShield
+4. NeuroTask
+5. One cloud or infrastructure project
+6. One ML or research project
