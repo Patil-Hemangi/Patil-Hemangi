@@ -49,10 +49,6 @@ My work includes private cloud architecture, GPU-enabled infrastructure, multi-a
 
 ![](https://nirzak-streak-stats.vercel.app/?user=Patil-Hemangi&theme=dark&hide_border=false)
 
-## Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
 ---
 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=Patil-Hemangi&theme=github-compact&hide_border=true)
