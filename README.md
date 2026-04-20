@@ -1,68 +1,58 @@
-# Hi, I'm Hemangi Patil
+# About Me:
 
-Infrastructure and cloud engineer with 3+ years of production experience building private cloud, HPC, and AI-focused systems. I am currently pursuing an M.S. in Computer Science at the University of South Florida and working at the intersection of cloud systems, AI infrastructure, and performance engineering.
+I'm Hemangi Patil, an M.S. Computer Science student at the University of South Florida and a Graduate Research Assistant at MAX Systems Lab. I build systems at the intersection of cloud infrastructure, AI platforms, HPC environments, and performance engineering.
 
-## About Me
+My work includes private cloud architecture, GPU-enabled infrastructure, multi-agent systems, RAG pipelines, backend optimization, and computer architecture research. I enjoy building practical systems that improve scalability, reliability, and decision-making across both production and research settings.
 
-- M.S. Computer Science student at the University of South Florida
-- Graduate Research Assistant at MAX Systems Lab
-- Former Solution Architect at Larsen & Toubro
-- Interested in AI infrastructure, cloud architecture, HPC, distributed systems, and systems performance
+## Socials:
 
-## What I Work On
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patilhemangi)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hemangirp15@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Patil-Hemangi)
 
-- Cloud and infrastructure design for large-scale compute environments
-- GPU-enabled systems for AI and ML workloads
-- Multi-agent systems and RAG pipelines
-- Performance analysis and simulation using gem5
-- Full-stack and applied systems projects
+## Tech Stack:
 
-## Experience Highlights
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/sql-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+![Dart](https://img.shields.io/badge/dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/aws-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![OpenShift](https://img.shields.io/badge/openshift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
+![Linux](https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/tensorflow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
+## Experience Highlights:
+
+- Built cloud and infrastructure solutions with 3+ years of production experience
 - Co-architected a private cloud platform scaled from about 2,500 to 4,500 VMs
 - Designed GPU lab environments using NVIDIA A100 and H100 systems
-- Improved backend performance for real-time financial systems
-- Working on large-scale data retrieval, indexing, and workload performance evaluation in research
+- Worked on AI infrastructure, RAG workflows, and multi-agent applications
+- Conducted performance analysis for data-intensive systems and gem5-based architecture research
 
-## Selected Projects
+## Featured Work:
 
-### [Computer-Architecture-Project_Gem5](https://github.com/Patil-Hemangi/Computer-Architecture-Project_Gem5)
-Microarchitectural analysis of HNSW vector search using gem5, with a focus on memory-latency bottlenecks, architectural tradeoffs, and performance evaluation.
+- [Computer-Architecture-Project_Gem5](https://github.com/Patil-Hemangi/Computer-Architecture-Project_Gem5) - Microarchitectural analysis of HNSW vector search using gem5
+- BayShield - Multi-agent AI disaster response platform with RAG, risk mapping, and adaptive coordination
+- NeuroTask - Flutter-based neurological assessment platform with millisecond-level timestamping and structured logging
 
-### BayShield
-Multi-agent AI disaster response platform with RAG, live risk mapping, shelter and resource coordination, and adaptive routing. Awarded at HackUSF 2026 and the Tampa Bay Resilience Design Challenge.
+## GitHub Stats:
 
-### NeuroTask
-Flutter-based system for digitizing neurological assessments with millisecond-level timestamping, structured session logging, and CSV export for clinical analysis.
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Patil-Hemangi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## Skills
+![](https://github-readme-stats.vercel.app/api?username=Patil-Hemangi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 
-### Systems and Cloud
-Linux, KVM, Docker, Kubernetes, AWS, Azure, OpenShift, IaaS design, network topology
+![](https://nirzak-streak-stats.vercel.app/?user=Patil-Hemangi&theme=dark&hide_border=false)
 
-### HPC and Infrastructure
-GPU computing, NVIDIA A100/H100, cloud management platforms, capacity planning
+## Random Dev Quote
 
-### AI and Data
-RAG pipelines, multi-agent systems, scikit-learn, TensorFlow, data preprocessing, model evaluation
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
-### Programming
-Python, Java, SQL, Dart
+---
 
-## Certifications
-
-- Red Hat OpenShift Admin (DO180)
-- Red Hat OpenShift Developer (DO188)
-- Microsoft Azure Fundamentals
-- Nutanix Multicloud Infrastructure
-
-## Publications
-
-- Predictive Modeling for Chronic Kidney Disease - IRJET, Jan 2025
-- A Machine Learning Approach to Diabetes Prediction - IRJET, Jan 2025
-
-## Connect
-
-- GitHub: [Patil-Hemangi](https://github.com/Patil-Hemangi)
-- LinkedIn: [patilhemangi](https://linkedin.com/in/patilhemangi)
-- Email: hemangirp15@gmail.com
+![](https://github-readme-activity-graph.vercel.app/graph?username=Patil-Hemangi&theme=github-compact&hide_border=true)
